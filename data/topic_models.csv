@@ -1,0 +1,6 @@
+Transformer,Embedding Dimensions,Number of Clusters,C_v Coherence,NPMI Coherence,Topic Diversity,Silhouette Score,Common TF-IDF Silhouette,Davies-Bouldin Index,Calinski-Harabasz Index,Outliers (%),Classified Passages (%),Row Coverage (%),Total Execution Time (s)
+MiniLM,384,71,0.3127,-0.2370,0.8915,0.0537,-0.0028,2.8861,3.8568,26.0521,73.9479,73.7,13.5667
+MPNet,768,71,0.3410,-0.2404,0.8803,0.0391,-0.0029,2.8129,4.4166,23.3467,76.6533,76.4,24.2442
+BGE,768,63,0.3495,-0.2184,0.9016,0.0384,-0.0009,3.0594,3.6590,28.2565,71.7435,71.6,23.9942
+E5,768,64,0.3473,-0.2267,0.8672,0.0405,-0.0011,3.0422,3.6975,31.1623,68.8377,68.7,22.1793
+GTE,768,64,0.3453,-0.2233,0.8938,0.0413,-0.0017,2.9194,4.2969,21.8437,78.1563,77.9,19.4519

@@ -1,0 +1,70 @@
+Topic,Topic Label,Row Count,Sentiment Score,Positive (%),Negative (%),Rating
+-1.0,Unclassified / Outliers,247,-0.143,12.927,27.240,6.696
+0.0,agent / cia / mission,77,-0.280,5.601,33.626,6.922
+1.0,married / couple / woman,39,-0.134,11.888,25.282,6.418
+2.0,friends / reunite / best friends,23,0.020,15.764,13.783,6.570
+3.0,mother / single / single mother,22,-0.354,6.691,42.126,6.518
+4.0,hero / stark / tony stark,20,-0.140,13.101,27.082,7.090
+5.0,killer / serial killer / detective,20,-0.364,2.595,38.984,6.590
+6.0,woman / young woman / phenomenon,20,-0.241,10.714,34.835,6.710
+7.0,girl / school / student,17,-0.345,8.009,42.459,6.506
+8.0,god / mortal / king,15,-0.191,8.480,27.617,6.033
+9.0,cops / cop / police,15,-0.379,4.477,42.425,7.013
+10.0,harry / curse / lord,14,-0.212,7.683,28.882,6.764
+11.0,writer / post apocalyptic / apocalyptic,14,-0.080,13.681,21.711,7.079
+12.0,witch / face / tales,14,-0.267,6.303,33.027,6.250
+13.0,ambitious / bennett / thief,13,-0.374,3.452,40.808,7.008
+14.0,hostage / kidnapped / west,13,-0.598,1.547,61.388,6.500
+15.0,vampire / vampires / martin,13,-0.213,7.487,28.784,6.162
+16.0,aging / cancer / year,12,-0.180,11.855,29.885,7.075
+17.0,passengers / pilot / stranded,12,-0.496,4.396,54.010,6.567
+18.0,mountain / jack / reclaim,12,-0.084,10.713,19.069,7.100
+19.0,actress / life / billionaire,12,0.063,22.002,15.730,6.542
+20.0,missing / hacker / suspected,12,-0.238,5.044,28.891,6.817
+21.0,sisters / isolated / parents,12,-0.482,3.236,51.403,6.325
+22.0,scheme / plans / uses,11,-0.364,5.865,42.224,6.973
+23.0,father / boy / suit,11,-0.143,7.213,21.500,7.536
+24.0,teacher / peter / class,11,-0.239,14.656,38.595,7.109
+25.0,alien race / aliens / intergalactic,10,-0.491,2.326,51.393,6.790
+26.0,deserted / island / desert,10,-0.262,5.923,32.125,7.160
+27.0,broker / christopher / firing,10,-0.227,10.740,33.481,7.060
+28.0,dragon / learns / friend,10,-0.182,9.160,27.349,6.550
+29.0,college / students / school senior,9,-0.187,8.250,26.990,6.778
+30.0,created / humanoid / experiment,9,-0.028,15.752,18.538,6.678
+31.0,magical / land / magician,9,0.289,32.635,3.715,7.378
+32.0,shelter / mississippi / bounty hunter,9,-0.460,4.475,50.506,7.456
+33.0,haunted / novel / tragedy,9,-0.313,3.145,34.484,6.533
+34.0,porn / producer / studio,9,-0.142,14.048,28.294,5.978
+35.0,restaurant / chef / company,9,-0.195,5.826,25.297,7.267
+36.0,space / earth / mission,8,-0.168,10.565,27.380,7.500
+37.0,1920s / british / mystery,8,-0.155,4.674,20.172,6.850
+38.0,plague / cure / monsters,8,-0.690,1.798,70.824,6.088
+39.0,heist / dominic toretto / toretto,7,-0.083,12.823,21.109,6.486
+40.0,robot / autobots / near future,7,0.120,22.683,10.659,6.886
+41.0,boxer / champion / rocky,7,0.079,19.318,11.464,6.929
+42.0,park / genetically / scientist,7,-0.177,7.183,24.870,6.529
+43.0,cabin / woods / friends,7,-0.091,16.552,25.675,5.471
+44.0,lawyer / hank / justice,7,-0.404,3.781,44.194,6.871
+45.0,pain / tale / reality,7,0.053,19.751,14.442,7.114
+46.0,dance / partying / girl,7,0.039,27.214,23.268,6.314
+47.0,theater / fulfill / dreams,6,-0.069,15.125,21.980,6.900
+48.0,men / government / 1962,6,-0.103,6.566,16.858,7.167
+49.0,pregnant / service / ned,6,-0.297,8.294,37.951,6.150
+50.0,billy / boxer / super,6,-0.182,7.329,25.480,7.367
+51.0,henry / dr / plot,6,-0.179,3.853,21.738,6.417
+52.0,father / son / digital,6,-0.199,8.903,28.831,6.533
+53.0,san francisco / francisco / san,6,-0.231,6.116,29.176,7.317
+54.0,france / queen / louis,6,-0.004,19.196,19.552,7.250
+55.0,believe / chance survival / shortly,6,-0.430,1.849,44.814,6.383
+56.0,aid / worker / dedicated family,5,-0.090,13.355,22.373,6.640
+57.0,weapon / crew / zone,5,-0.436,3.268,46.881,7.140
+58.0,seoul / giant / monster,5,-0.659,1.713,67.571,6.380
+59.0,returns / survivors / began,5,0.085,22.261,13.776,5.920
+60.0,seniors / night / party,5,-0.611,2.365,63.456,7.180
+61.0,reconnect / ex / 17 year,5,-0.352,4.728,39.957,6.700
+62.0,teenager / descendant / classmate,5,-0.106,9.819,20.392,6.240
+63.0,beautiful / leads / broadway,5,0.071,19.347,12.273,5.840
+64.0,drug / kingpin / dealers,5,-0.336,2.481,36.050,6.940
+65.0,neighborhood / music / los angeles,5,0.136,23.907,10.316,7.060
+66.0,singer / solo / romance,5,0.133,30.681,17.401,6.660
+67.0,marine / searches / camp,5,-0.089,7.400,16.350,6.720
